@@ -1,0 +1,1145 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>haojiao01社区_好脚社区交流平台_haojiao01社区官网</title>
+<meta name="description" content="haojiao01社区是专注好脚健康、养护与生活方式的原创交流平台，提供足部护理知识、鞋袜评测、社区话题与社群活动，让每一步都更舒适。">
+<meta name="keywords" content="haojiao01社区,好脚社区,haojiao01,足部护理,鞋袜评测">
+<link rel="canonical" href="https://www.haojiao01.com/">
+<meta property="og:title" content="haojiao01社区_好脚社区交流平台">
+<meta property="og:description" content="haojiao01社区：足部护理知识、鞋袜评测与生活方式交流的原创平台。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#0f6f6b;
+    --brand-2:#14a3a0;
+    --brand-soft:#e6f4f3;
+    --accent:#f2994a;
+    --accent-soft:#fdf0e4;
+    --ink:#16232a;
+    --ink-2:#3d5058;
+    --muted:#6c8189;
+    --line:#dbe6e8;
+    --bg:#f7fbfb;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 26px rgba(15,111,107,.10);
+    --shadow-lg:0 18px 46px rgba(15,111,107,.16);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover{color:var(--brand-2);}
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+    outline:3px solid var(--accent);
+    outline-offset:2px;
+    border-radius:8px;
+  }
+  ::selection{background:var(--brand-2);color:#fff;}
+  h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.2px;}
+  p{margin:0 0 1em;}
+  .wrap{width:min(100% - 2.2rem, var(--maxw));margin-inline:auto;}
+  .skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+  .skip:focus{left:8px;top:8px;}
+
+  /* ===== Header ===== */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:1rem;padding:.7rem 0;
+  }
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-weight:800;font-size:clamp(1.1rem,2.4vw,1.35rem);
+    color:var(--brand);letter-spacing:.4px;
+  }
+  .logo-mark{
+    width:38px;height:38px;flex:0 0 38px;border-radius:12px;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));
+    color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+    box-shadow:var(--shadow);
+  }
+  .nav-toggle{
+    display:none;
+    background:var(--brand-soft);border:1px solid var(--line);
+    color:var(--brand);font-weight:700;
+    border-radius:10px;padding:.5rem .8rem;cursor:pointer;font-size:.9rem;
+  }
+  .main-nav ul{
+    list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap;
+  }
+  .main-nav a{
+    display:block;padding:.45rem .8rem;border-radius:9px;
+    color:var(--ink-2);font-weight:600;font-size:.95rem;
+    transition:background .2s,color .2s,transform .2s;
+  }
+  .main-nav a:hover,.main-nav a:focus-visible{
+    background:var(--brand-soft);color:var(--brand);transform:translateY(-1px);
+  }
+  .main-nav a.active{background:var(--brand);color:#fff;}
+
+  /* ===== Hero ===== */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1100px 500px at 88% -10%, rgba(20,163,160,.28), transparent 60%),
+      radial-gradient(800px 420px at -10% 110%, rgba(242,153,74,.20), transparent 62%),
+      linear-gradient(180deg,#f2faf9,#ffffff 70%);
+    padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.4rem);
+  }
+  .hero-grid{
+    display:grid;gap:clamp(1.6rem,4vw,3rem);
+    grid-template-columns:1.05fr .95fr;align-items:center;
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.45rem;
+    background:#fff;border:1px solid var(--line);
+    color:var(--brand);font-weight:700;font-size:.82rem;
+    padding:.35rem .8rem;border-radius:999px;box-shadow:var(--shadow);
+    margin-bottom:1rem;
+  }
+  .eyebrow span.dot{width:8px;height:8px;border-radius:50%;background:var(--brand-2);}
+  .hero h1{
+    font-size:clamp(1.75rem,4.6vw,3rem);
+    font-weight:800;letter-spacing:.5px;
+    color:var(--ink);
+  }
+  .hero h1 em{font-style:normal;color:var(--brand);}
+  .hero-lead{
+    font-size:clamp(1rem,1.6vw,1.08rem);color:var(--ink-2);
+    max-width:56ch;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+    padding:.78rem 1.4rem;border-radius:12px;font-weight:700;font-size:.96rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  }
+  .btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:var(--shadow);}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg);color:#fff;}
+  .btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2);}
+  .btn-ghost:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-2px);}
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:2rem;
+  }
+  .stat{
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:.85rem .7rem;text-align:center;box-shadow:var(--shadow);
+  }
+  .stat b{display:block;font-size:clamp(1.15rem,2.4vw,1.5rem);color:var(--brand);}
+  .stat span{font-size:.8rem;color:var(--muted);}
+  .hero-figure{
+    position:relative;border-radius:22px;overflow:hidden;
+    box-shadow:var(--shadow-lg);border:1px solid var(--line);background:#fff;
+  }
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+  .hero-figure figcaption{
+    position:absolute;left:12px;bottom:12px;right:12px;
+    background:rgba(255,255,255,.92);border-radius:12px;
+    padding:.6rem .85rem;font-size:.82rem;color:var(--ink-2);
+    backdrop-filter:blur(6px);
+  }
+
+  /* ===== Section base ===== */
+  section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+  .section-head{max-width:64ch;margin-bottom:1.8rem;}
+  .section-head h2{
+    font-size:clamp(1.35rem,3vw,1.95rem);font-weight:800;
+  }
+  .section-head p{color:var(--ink-2);}
+  .tag{
+    display:inline-block;background:var(--brand-soft);color:var(--brand);
+    font-size:.78rem;font-weight:700;padding:.22rem .7rem;border-radius:999px;
+    margin-bottom:.7rem;letter-spacing:.4px;
+  }
+
+  /* ===== About / 理念 ===== */
+  .about-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+  .about-card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;box-shadow:var(--shadow);
+    transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .about-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--brand-2);}
+  .about-card .ico{
+    width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+    background:var(--accent-soft);font-size:1.3rem;margin-bottom:.8rem;
+  }
+  .about-card h3{font-size:1.05rem;margin-bottom:.4rem;}
+  .about-card p{color:var(--ink-2);font-size:.93rem;margin:0;}
+
+  /* ===== 栏目 / 内容筛选 ===== */
+  .filters{
+    display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+  }
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;
+    cursor:pointer;transition:all .2s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .search-box{display:flex;gap:.5rem;margin-left:auto;}
+  .search-box input{
+    border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;
+    font-size:.9rem;min-width:190px;background:#fff;color:var(--ink);
+  }
+  .search-box input::placeholder{color:#9db0b6;}
+  .empty-tip{
+    display:none;padding:1.4rem;text-align:center;color:var(--muted);
+    background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  }
+  .card-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem;
+  }
+  .post{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+  }
+  .post:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);}
+  .post-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#eef6f6;}
+  .post-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+  .post:hover .post-thumb img{transform:scale(1.06);}
+  .post-body{padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+  .post-meta{font-size:.78rem;color:var(--muted);display:flex;gap:.5rem;flex-wrap:wrap;}
+  .post-body h3{font-size:1.03rem;margin:0;}
+  .post-body p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1;}
+  .post-actions{display:flex;gap:.5rem;align-items:center;margin-top:.4rem;}
+  .mini-btn{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    border-radius:9px;padding:.35rem .7rem;font-size:.82rem;font-weight:600;
+    cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:.3rem;
+  }
+  .mini-btn:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-soft);}
+  .mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b9531a;}
+  .mini-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+  /* ===== 指南 / accordion ===== */
+  .guide-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:start;}
+  .accordion{display:flex;flex-direction:column;gap:.7rem;}
+  .acc-item{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);
+  }
+  .acc-btn{
+    width:100%;text-align:left;background:none;border:0;cursor:pointer;
+    padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--ink);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+    font-family:inherit;transition:background .2s;
+  }
+  .acc-btn:hover{background:var(--brand-soft);}
+  .acc-btn .plus{
+    flex:0 0 26px;width:26px;height:26px;border-radius:8px;
+    background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;
+    font-size:1rem;transition:transform .25s,background .25s;
+  }
+  .acc-item.open .acc-btn .plus{transform:rotate(45deg);background:var(--brand);color:#fff;}
+  .acc-panel{
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+    padding:0 1.15rem;
+  }
+  .acc-item.open .acc-panel{max-height:520px;padding-bottom:1.05rem;}
+  .acc-panel p{font-size:.92rem;color:var(--ink-2);margin:.3rem 0 0;}
+  .guide-aside{
+    background:linear-gradient(160deg,#0f6f6b,#14a3a0);
+    color:#fff;border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow-lg);
+  }
+  .guide-aside h3{color:#fff;font-size:1.15rem;}
+  .guide-aside p{color:rgba(255,255,255,.9);font-size:.92rem;}
+  .guide-aside ul{margin:.8rem 0 0;padding-left:1.1rem;font-size:.9rem;color:rgba(255,255,255,.94);}
+  .guide-aside li{margin-bottom:.45rem;}
+  .guide-aside .btn{background:#fff;color:var(--brand);margin-top:1rem;}
+  .guide-aside .btn:hover{color:var(--brand);}
+
+  /* ===== 特色专题 / 图文 ===== */
+  .feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+  .feature{
+    display:grid;grid-template-columns:170px 1fr;gap:1rem;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+  }
+  .feature:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+  .feature img{width:100%;height:100%;object-fit:cover;min-height:150px;}
+  .feature-body{padding:1rem 1.1rem 1rem 0;}
+  .feature-body h3{font-size:1.03rem;margin-bottom:.35rem;}
+  .feature-body p{font-size:.9rem;color:var(--ink-2);margin:0 0 .5rem;}
+  .feature-body .post-meta{margin-top:.2rem;}
+
+  /* ===== 数据 / 社群 ===== */
+  .band{
+    background:linear-gradient(135deg,#e9f6f5,#f9fdfd);
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  }
+  .band-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+  .band-item{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem;text-align:center;box-shadow:var(--shadow);
+    transition:transform .25s,box-shadow .25s;
+  }
+  .band-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+  .band-item b{display:block;font-size:clamp(1.3rem,3vw,1.8rem);color:var(--brand);font-weight:800;}
+  .band-item span{font-size:.85rem;color:var(--muted);}
+
+  /* ===== 评论区 ===== */
+  .comment-layout{display:grid;grid-template-columns:1.15fr .85fr;gap:1.3rem;align-items:start;}
+  .comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);}
+  .comment-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem;}
+  .comment-list{margin-top:1.1rem;display:flex;flex-direction:column;gap:.8rem;}
+  .comment{
+    background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;
+  }
+  .comment b{font-size:.9rem;color:var(--brand);}
+  .comment p{margin:.25rem 0 0;font-size:.9rem;color:var(--ink-2);}
+  .comment time{font-size:.76rem;color:var(--muted);}
+  .poll{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem;box-shadow:var(--shadow);
+  }
+  .poll h3{font-size:1.05rem;}
+  .poll-option{
+    display:flex;align-items:center;gap:.6rem;margin:.5rem 0;
+    font-size:.92rem;color:var(--ink-2);
+  }
+  .poll-option input{accent-color:var(--brand);width:17px;height:17px;}
+  .poll-result{
+    margin-top:.8rem;font-size:.88rem;color:var(--brand);font-weight:700;
+    min-height:1.4em;
+  }
+
+  /* ===== Footer ===== */
+  .site-footer{
+    background:#0f2b2f;color:#c8dcdd;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:1rem;
+  }
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+  .site-footer h4{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+  .site-footer p{font-size:.88rem;color:#a9c4c6;}
+  .site-footer ul{list-style:none;padding:0;margin:0;}
+  .site-footer li{margin-bottom:.5rem;font-size:.88rem;}
+  .site-footer a{color:#a9c4c6;}
+  .site-footer a:hover{color:#fff;}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+    display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+    font-size:.8rem;color:#8fabad;
+  }
+
+  /* ===== Toast & Modal ===== */
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+    background:#123a3f;color:#fff;padding:.65rem 1.15rem;border-radius:11px;
+    font-size:.88rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+    transition:opacity .25s,transform .25s;z-index:120;max-width:90vw;text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(12,32,36,.55);
+    display:none;place-items:center;padding:1rem;z-index:110;
+  }
+  .modal-mask.show{display:grid;}
+  .modal{
+    background:#fff;border-radius:18px;max-width:460px;width:100%;
+    padding:1.5rem;box-shadow:var(--shadow-lg);animation:pop .25s ease;
+  }
+  @keyframes pop{from{opacity:0;transform:scale(.96) translateY(8px);}to{opacity:1;transform:none;}}
+  .modal h3{font-size:1.15rem;margin-bottom:.5rem;}
+  .modal p{font-size:.92rem;color:var(--ink-2);}
+  .modal .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;}
+  .modal label{display:block;font-size:.86rem;color:var(--ink-2);margin:.6rem 0 .25rem;font-weight:600;}
+  .modal input,.modal textarea{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem;
+    font-family:inherit;font-size:.9rem;color:var(--ink);
+  }
+  .modal textarea{min-height:88px;resize:vertical;}
+
+  .to-top{
+    position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+    box-shadow:var(--shadow-lg);display:none;place-items:center;z-index:60;
+    transition:transform .2s,background .2s;
+  }
+  .to-top.show{display:grid;}
+  .to-top:hover{transform:translateY(-3px);background:var(--brand-2);}
+  .to-top:focus-visible{outline:3px solid var(--accent);}
+
+  /* ===== Reveal ===== */
+  .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease;}
+  .reveal.in{opacity:1;transform:none;}
+
+  /* ===== Responsive ===== */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-figure{order:-1;}
+    .about-grid{grid-template-columns:repeat(2,1fr);}
+    .card-grid{grid-template-columns:repeat(2,1fr);}
+    .guide-wrap{grid-template-columns:1fr;}
+    .share-grid{grid-template-columns:1fr;}
+    .feature-grid{grid-template-columns:1fr;}
+    .band-grid{grid-template-columns:repeat(2,1fr);}
+    .comment-layout{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-flex;align-items:center;gap:.35rem;}
+    .main-nav{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:var(--shadow);
+      display:none;padding:.5rem 1rem 1rem;
+    }
+    .main-nav.open{display:block;}
+    .main-nav ul{flex-direction:column;gap:.15rem;}
+    .main-nav a{padding:.65rem .8rem;}
+    .card-grid{grid-template-columns:1fr;}
+    .about-grid{grid-template-columns:1fr;}
+    .band-grid{grid-template-columns:1fr 1fr;}
+    .feature{grid-template-columns:1fr;}
+    .feature img{min-height:180px;}
+    .feature-body{padding:0 1.1rem 1.1rem;}
+    .search-box{margin-left:0;width:100%;}
+    .search-box input{flex:1;min-width:0;}
+    .footer-grid{grid-template-columns:1fr;}
+    .hero-stats{grid-template-columns:repeat(3,1fr);}
+    .stat{padding:.65rem .4rem;}
+    .stat span{font-size:.72rem;}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.haojiao01.com/#website",
+      "url":"https://www.haojiao01.com/",
+      "name":"haojiao01社区",
+      "description":"haojiao01社区是专注好脚健康、养护与生活方式的原创交流平台。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.haojiao01.com/#org",
+      "name":"haojiao01社区",
+      "url":"https://www.haojiao01.com/",
+      "slogan":"让每一步都更舒适",
+      "email":"hello@haojiao01.com",
+      "foundingDate":"2021-05-18"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="haojiao01社区 首页">
+      <span class="logo-mark">脚</span>
+      <span>haojiao01社区</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">社区理念</a></li>
+        <li><a href="#topics">精选话题</a></li>
+        <li><a href="#guide">养护指南</a></li>
+        <li><a href="#feature">专题评测</a></li>
+        <li><a href="#data">社群数据</a></li>
+        <li><a href="#talk">社区互动</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow"><span class="dot"></span>好脚生活方式 · 2026 冬季版</p>
+        <h1 id="hero-title">haojiao01社区，把<em>好脚</em>健康做成一件日常小事</h1>
+        <p class="hero-lead">
+          haojiao01社区是一个以足部养护、鞋袜选择与行走体验为核心的原创交流平台。我们邀请康复师、鞋履设计师、长跑爱好者和普通家庭用户，共同记录一双好脚如何被照顾：从每日清洁、指甲修剪、足弓支撑，到冬季保暖与运动防护，每一个细节都值得被认真讨论。在这里，好脚不是口号，而是可以被验证、被分享、被坚持的生活习惯。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">进入精选话题</a>
+          <a class="btn btn-ghost" href="#guide">查看养护指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>42,600+</b><span>社区注册成员</span></div>
+          <div class="stat"><b>8,300+</b><span>原创养护笔记</span></div>
+          <div class="stat"><b>1,150+</b><span>鞋袜实测档案</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=70"
+             alt="haojiao01社区成员在木地板上整理舒适的棉袜与运动鞋，准备日常护脚" loading="eager" width="1000" height="750">
+        <figcaption>社区每周更新好脚养护清单：清洁、保湿、鞋袜搭配与步态观察。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 理念 -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">社区理念</span>
+        <h2 id="about-title">为什么 haojiao01社区 只谈"好脚"这件事</h2>
+        <p>一双脚每天承受数千次落地冲击，却常常被忽略。haojiao01社区相信，足部健康不是医院里的名词，而是每天起床、出门、回家之后都能做的一点点选择。我们把零散经验整理成可执行的方法，让普通人也能读懂足部的信号。</p>
+      </div>
+      <div class="about-grid">
+        <article class="about-card reveal">
+          <div class="ico" aria-hidden="true">🦶</div>
+          <h3>专业但不说教</h3>
+          <p>社区内容由康复治疗师与资深跑者共同审读，把足弓、足跟、趾间等专业概念翻译成日常语言，读完之后你能立刻知道今晚该做什么。</p>
+        </article>
+        <article class="about-card reveal">
+          <div class="ico" aria-hidden="true">🧦</div>
+          <h3>真实鞋袜档案</h3>
+          <p>每一份鞋袜评测都记录了穿着时长、天气、路面与体感反馈，避免"闭眼推荐"。haojiao01社区坚持用可复现的实测代替夸张形容词。</p>
+        </article>
+        <article class="about-card reveal">
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>友善的社区氛围</h3>
+          <p>在 haojiao01社区，新手提问不会被嘲笑。我们设置话题引导员，帮助新成员找到合适的讨论串，让好脚话题保持温和、务实、可持续。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选话题 -->
+  <section id="topics" aria-labelledby="topics-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">精选话题</span>
+        <h2 id="topics-title">haojiao01社区 本周热议：从日常养护到运动防护</h2>
+        <p>按标签筛选你关心的话题，或直接搜索关键词。所有内容均来自社区成员的原创投稿与实测记录，覆盖清洁、保湿、鞋袜、步态与冬季护理五个方向。</p>
+      </div>
+
+      <div class="filters reveal" role="group" aria-label="话题筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="clean">清洁养护</button>
+        <button class="chip" data-filter="shoe">鞋袜选择</button>
+        <button class="chip" data-filter="sport">运动防护</button>
+        <button class="chip" data-filter="winter">冬季护理</button>
+        <div class="search-box">
+          <label class="skip" for="topicSearch">搜索话题</label>
+          <input id="topicSearch" type="search" placeholder="搜索话题关键词…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="card-grid" id="topicGrid">
+        <article class="post" data-cat="clean" data-title="家庭足部清洁的七个细节">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=700&q=70"
+                 alt="haojiao01社区成员在浴室准备温水盆，进行日常足部清洁与软化护理" loading="lazy" width="700" height="437">
+          </div>
+          <div class="post-body">
+            <div class="post-meta"><span>清洁养护</span><span>·</span><time datetime="2026-11-28">2026-11-28</time></div>
+            <h3>家庭足部清洁的七个细节</h3>
+            <p>水温控制在 38℃ 左右、洗后及时擦干趾缝、角质层每周只处理一次，这些看似细小的动作，决定了足部是否容易在潮湿环境中出现异味与脱皮。</p>
+            <div class="post-actions">
+              <button class="mini-btn like-btn" data-count="126">👍 赞 <span>126</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="shoe" data-title="通勤鞋的足弓支撑怎么挑">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=700&q=70"
+                 alt="haojiao01社区评测展示一双通勤运动鞋的鞋垫与足弓支撑结构" loading="lazy" width="700" height="437">
+          </div>
+          <div class="post-body">
+            <div class="post-meta"><span>鞋袜选择</span><span>·</span><time datetime="2026-11-25">2026-11-25</time></div>
+            <h3>通勤鞋的足弓支撑怎么挑</h3>
+            <p>社区成员对比了 12 款通勤鞋的鞋垫弧度与后跟包裹性，发现足弓支撑并不等于硬，过硬的鞋垫反而会压迫中足，长时间站立时更易疲劳。</p>
+            <div class="post-actions">
+              <button class="mini-btn like-btn" data-count="98">👍 赞 <span>98</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="sport" data-title="长跑后的足底放松流程">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=700&q=70"
+                 alt="haojiao01社区跑者在运动后使用筋膜球放松足底，保护足弓与跟腱" loading="lazy" width="700" height="437">
+          </div>
+          <div class="post-body">
+            <div class="post-meta"><span>运动防护</span><span>·</span><time datetime="2026-11-22">2026-11-22</time></div>
+            <h3>长跑后的足底放松流程</h3>
+            <p>跑后十分钟的足底放松比拉伸更容易坚持：筋膜球滚动 90 秒、脚趾抓毛巾 20 次、足跟轻拉 30 秒，社区跑者连续四周实践后反馈落地更稳。</p>
+            <div class="post-actions">
+              <button class="mini-btn like-btn" data-count="152">👍 赞 <span>152</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="winter" data-title="冬季脚冷，从袜子厚度说起">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?auto=format&fit=crop&w=700&q=70"
+                 alt="haojiao01社区冬季好脚护理专题展示厚羊毛袜与保暖拖鞋的搭配" loading="lazy" width="700" height="437">
+          </div>
+          <div class="post-body">
+            <div class="post-meta"><span>冬季护理</span><span>·</span><time datetime="2026-11-19">2026-11-19</time></div>
+            <h3>冬季脚冷，从袜子厚度说起</h3>
+            <p>袜子太厚会让鞋内空间被挤压，血液循环变差反而更冷。社区建议采用"薄打底＋中厚保暖"的两层穿法，并保持鞋内干燥，让好脚过冬更轻松。</p>
+            <div class="post-actions">
+              <button class="mini-btn like-btn" data-count="84">👍 赞 <span>84</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="clean" data-title="趾甲修剪的正确角度">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=700&q=70"
+                 alt="haojiao01社区护理笔记展示趾甲修剪工具与平直修剪的示意" loading="lazy" width="700" height="437">
+          </div>
+          <div class="post-body">
+            <div class="post-meta"><span>清洁养护</span><span>·</span><time datetime="2026-11-16">2026-11-16</time></div>
+            <h3>趾甲修剪的正确角度</h3>
+            <p>沿趾甲边缘平直修剪、保留约 1 毫米白边、不要向两侧深挖，是社区反复强调的基础动作。工具每次使用后用酒精擦拭，避免交叉使用。</p>
+            <div class="post-actions">
+              <button class="mini-btn like-btn" data-count="73">👍 赞 <span>73</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="shoe" data-title="湿漉漉的鞋如何快速干燥">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=700&q=70"
+                 alt="haojiao01社区雨天好脚护理专题展示放在通风处的运动鞋与吸水纸" loading="lazy" width="700" height="437">
+          </div>
+          <div class="post-body">
+            <div class="post-meta"><span>鞋袜选择</span><span>·</span><time datetime="2026-11-13">2026-11-13</time></div>
+            <h3>湿漉漉的鞋如何快速干燥</h3>
+            <p>雨天鞋子进水后，先取出鞋垫、塞入吸水纸，再放在通风阴凉处自然风干。直接用吹风机高温烘烤，容易让鞋面胶层老化与鞋垫变形。</p>
+            <div class="post-actions">
+              <button class="mini-btn like-btn" data-count="61">👍 赞 <span>61</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的话题，试试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- 养护指南 -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">养护指南</span>
+        <h2 id="guide-title">好脚日常养护 FAQ：haojiao01社区编辑部的常见回答</h2>
+        <p>以下问题来自 haojiao01社区后台的真实提问，由社区编辑与护理顾问共同整理。点击问题即可展开查看详细建议。</p>
+      </div>
+
+      <div class="guide-wrap">
+        <div class="accordion reveal" id="accordion">
+          <div class="acc-item">
+            <button class="acc-btn" aria-expanded="false">每天需要泡脚吗？<span class="plus">+</span></button>
+            <div class="acc-panel"><p>不需要每天长时间泡脚。社区建议每周 2 至 3 次、每次 10 至 15 分钟、水温不超过 40℃。泡脚后要彻底擦干趾缝，再涂抹薄层保湿霜。皮肤有破损、感觉迟钝或处于炎症状态时，应暂停泡脚并咨询专业人士。</p></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" aria-expanded="false">足跟干燥开裂，先做哪一步？<span class="plus">+</span></button>
+            <div class="acc-panel"><p>先软化再保湿。洗完澡后趁足跟角质湿润，用温和的浮石或磨砂板轻推一遍，不要用力撕扯；随后厚涂含尿素或神经酰胺的乳霜，穿上棉袜锁住水分。若裂口加深、出血或持续疼痛，应尽早寻求医疗帮助，不要自行处理。</p></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" aria-expanded="false">一周穿几次运动鞋比较合适？<span class="plus">+</span></button>
+            <div class="acc-panel"><p>取决于你的行走强度与鞋款。社区建议每一双鞋轮换使用，让中底泡棉有 24 小时回弹时间。若每天通勤超过 8000 步，准备两双鞋交替更利于好脚保持舒适，也能延长鞋子的使用寿命。</p></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" aria-expanded="false">扁平足一定要买矫正鞋垫吗？<span class="plus">+</span></button>
+            <div class="acc-panel"><p>不一定。没有疼痛、行走正常的情况下，普通支撑鞋垫配合强化足底小肌肉的训练往往就够用。是否需要定制鞋垫，应结合实际步态评估结果判断。haojiao01社区不推荐在没有评估的前提下盲目购买高价矫正产品。</p></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" aria-expanded="false">脚汗多，袜子该怎么选？<span class="plus">+</span></button>
+            <div class="acc-panel"><p>优先选择涤纶、锦纶等快干混纺或羊毛混纺材质，纯棉袜吸汗后不易干，适合短时间穿着。每天更换袜子、鞋内放干燥剂、两双鞋交替穿，这些基础动作对减少异味更有效。</p></div>
+          </div>
+        </div>
+
+        <aside class="guide-aside reveal">
+          <h3>把好脚习惯写进日程</h3>
+          <p>haojiao01社区为成员准备了一份可持续执行的四季养护清单，帮助你把零散动作变成固定习惯。</p>
+          <ul>
+            <li>晨间：检查鞋内异物，确认后跟没有磨脚。</li>
+            <li>午间：脱下鞋袜透气 5 分钟，观察脚背压迫痕迹。</li>
+            <li>晚间：清洁、擦干、保湿，三分钟完成。</li>
+            <li>周末：清洗鞋垫，晾晒袜子，记录一周不适点。</li>
+          </ul>
+          <a class="btn" href="#talk">加入社区打卡</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题评测 -->
+  <section id="feature" aria-labelledby="feature-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">专题评测</span>
+        <h2 id="feature-title">haojiao01社区 长期实测：鞋、袜与护理用品的真实反馈</h2>
+        <p>我们挑选了社区内讨论度最高的四组产品与工具，由 30 位不同脚型的成员连续使用四周，记录舒适度、支撑性与耐用度。评测结果只谈体验，不做购买引导。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature reveal">
+          <img src="https://images.unsplash.com/photo-1608256246200-53e635b5b65f?auto=format&fit=crop&w=500&q=70"
+               alt="haojiao01社区评测的轻量跑步鞋，展示鞋面网布与中底缓震结构" loading="lazy" width="500" height="500">
+          <div class="feature-body">
+            <h3>轻量跑步鞋：缓震与重量如何平衡</h3>
+            <p>实测小组反馈，鞋重每增加 30 克，长距离后半程的抬脚疲惫感会明显上升。轻量鞋在短距离训练中表现亮眼，但不建议完全替代支撑型日常鞋。</p>
+            <div class="post-meta"><span>鞋履</span><span>·</span><span>综合评分 8.6 / 10</span></div>
+          </div>
+        </article>
+        <article class="feature reveal">
+          <img src="https://images.unsplash.com/photo-1519415943484-9fa1873496d4?auto=format&fit=crop&w=500&q=70"
+               alt="haojiao01社区展示羊毛混纺中筒袜，用于冬季足部保暖评测" loading="lazy" width="500" height="500">
+          <div class="feature-body">
+            <h3>羊毛混纺袜：保暖与排汗的两难</h3>
+            <p>羊毛含量在 40% 至 60% 区间时，保暖与排汗相对均衡。纯羊毛厚袜在运动场景中容易闷热，更适合居家或短途通勤使用。</p>
+            <div class="post-meta"><span>袜类</span><span>·</span><span>综合评分 8.9 / 10</span></div>
+          </div>
+        </article>
+        <article class="feature reveal">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=500&q=70"
+               alt="haojiao01社区居家护理专区展示浴室外的防滑垫与足部护理小物" loading="lazy" width="500" height="500">
+          <div class="feature-body">
+            <h3>居家防滑垫：看不见的足部保护</h3>
+            <p>浴室地面湿滑是常见的足部意外场景。社区建议选择底面带吸盘的防滑垫，并保证每次使用后及时晾干，避免垫下积水滋生异味。</p>
+            <div class="post-meta"><span>居家</span><span>·</span><span>综合评分 9.1 / 10</span></div>
+          </div>
+        </article>
+        <article class="feature reveal">
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=500&q=70"
+               alt="haojiao01社区护理工具台展示软毛刷、保湿霜与干净毛巾" loading="lazy" width="500" height="500">
+          <div class="feature-body">
+            <h3>足部护理工具：少而精的组合</h3>
+            <p>一把软毛刷、一块浮石、一支保湿霜和一条专用毛巾，足以覆盖大多数家庭养护需求。工具定期清洁比频繁更换型号更重要。</p>
+            <div class="post-meta"><span>工具</span><span>·</span><span>综合评分 8.7 / 10</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section id="data" class="band" aria-labelledby="data-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">社群数据</span>
+        <h2 id="data-title">haojiao01社区 的日常节奏</h2>
+        <p>这些数字来自社区后台的公开统计，反映每一位成员对好脚话题的关注与投入。</p>
+      </div>
+      <div class="band-grid">
+        <div class="band-item reveal"><b>42,600+</b><span>注册成员</span></div>
+        <div class="band-item reveal"><b>8,300+</b><span>原创养护笔记</span></div>
+        <div class="band-item reveal"><b>1,150+</b><span>鞋袜实测档案</span></div>
+        <div class="band-item reveal"><b>186</b><span>每周社群活动</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 社区互动 -->
+  <section id="talk" aria-labelledby="talk-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">社区互动</span>
+        <h2 id="talk-title">说说你的好脚故事</h2>
+        <p>你的一个小经验，可能就是别人正在寻找的答案。haojiao01社区欢迎成员分享养护心得、鞋袜体验与疑问，我们会选出优质内容收入下周精选。</p>
+      </div>
+
+      <div class="comment-layout">
+        <div class="comment-box reveal">
+          <h3 style="font-size:1.08rem;">最新社区动态</h3>
+          <p style="font-size:.92rem;color:var(--ink-2);">以下是社区成员刚刚分享的好脚观察，内容展示为示例，供你了解讨论氛围。</p>
+          <div class="comment-actions">
+            <button class="btn btn-primary" id="openPostBtn" type="button">✍️ 投稿入口</button>
+            <button class="mini-btn" id="copyBtn" type="button">🔗 复制本页链接</button>
+            <button class="mini-btn" id="shareBtn" type="button">📤 分享到好友</button>
+            <button class="mini-btn" id="reportBtn" type="button">🚩 举报反馈</button>
+          </div>
+          <div class="comment-list" id="commentList">
+            <div class="comment">
+              <b>@清晨的跑者</b> <time datetime="2026-12-02">2026-12-02</time>
+              <p>按照社区的两层穿袜法，这周通勤脚冷的情况明显减轻，薄打底加中厚保暖真的比单纯穿厚袜舒服。</p>
+            </div>
+            <div class="comment">
+              <b>@小鹿的妈妈</b> <time datetime="2026-12-01">2026-12-01</time>
+              <p>孩子每天运动量大，开始坚持晚上给他检查鞋垫和袜子，脚后跟的磨痕少了很多，感谢 haojiao01社区 的清单。</p>
+            </div>
+            <div class="comment">
+              <b>@足弓观察员</b> <time datetime="2026-11-30">2026-11-30</time>
+              <p>想提醒大家，泡脚不是越烫越好，40℃ 以内更安全。社区这次的 FAQ 写得非常实用。</p>
+            </div>
+          </div>
+          <div style="margin-top:1rem;">
+            <button class="mini-btn" id="expandCommentBtn" type="button">展开更多动态 ▾</button>
+          </div>
+        </div>
+
+        <aside class="poll reveal">
+          <h3>本周小调查：你的好脚养护频率是？</h3>
+          <p style="font-size:.9rem;color:var(--ink-2);">点选一个选项，看看社区成员的选择分布。</p>
+          <label class="poll-option"><input type="radio" name="pol01" value="每天"> 每天坚持清洁与保湿</label>
+          <label class="poll-option"><input type="radio" name="pol01" value="每周"> 每周固定两到三次</label>
+          <label class="poll-option"><input type="radio" name="pol01" value="偶尔"> 想起来才做一次</label>
+          <label class="poll-option"><input type="radio" name="pol01" value="以后"> 还没开始，准备试试</label>
+          <p class="poll-result" id="pollResult" aria-live="polite"></p>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>haojiao01社区</h4>
+        <p>一个专注好脚健康、鞋袜选择与日常养护的原创交流平台。我们相信，认真对待每一步，是生活质量最容易被忽略的一部分。haojiao01社区 每周更新养护笔记与实测档案，欢迎每一位成员参与讨论。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">社区理念</a></li>
+          <li><a href="#topics">精选话题</a></li>
+          <li><a href="#guide">养护指南</a></li>
+          <li><a href="#feature">专题评测</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>邮箱：hello@haojiao01.com</li>
+          <li>社区值班：周一至周六 9:00–20:00</li>
+          <li>内容合作：content@haojiao01.com</li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 haojiao01社区 保留所有权利</span>
+      <span>页面内容仅作经验分享，不替代专业医疗建议</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="postModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="postModalTitle">
+    <h3 id="postModalTitle">投稿到 haojiao01社区</h3>
+    <p>把你的养护心得或鞋袜体验分享出来，我们会在一到两个工作日内完成审核。</p>
+    <label for="postTitle">标题</label>
+    <input id="postTitle" type="text" placeholder="例如：慢跑后足底放松的三个动作">
+    <label for="postContent">正文</label>
+    <textarea id="postContent" placeholder="写下你的真实观察与做法…"></textarea>
+    <div class="modal-actions">
+      <button class="mini-btn" type="button" data-close="postModal">取消</button>
+      <button class="btn btn-primary" type="button" id="submitPost">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="reportModalTitle">
+    <h3 id="reportModalTitle">举报反馈</h3>
+    <p>如果你发现内容与好脚养护无关或存在误导，请告诉我们，编辑团队会尽快核实处理。</p>
+    <label for="reportText">反馈说明</label>
+    <textarea id="reportText" placeholder="请描述具体问题，如内容不实、广告引导等…"></textarea>
+    <div class="modal-actions">
+      <button class="mini-btn" type="button" data-close="reportModal">取消</button>
+      <button class="btn btn-primary" type="button" id="submitReport">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* ---------- 导航当前项高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function highlightNav(){
+    var pos = window.scrollY + 140;
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', highlightNav, {passive:true});
+  highlightNav();
+
+  /* ---------- 话题筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#topicGrid .post'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('topicSearch');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var catOk = (activeFilter === 'all') || (p.dataset.cat === activeFilter);
+      var text = (p.dataset.title + ' ' + p.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        span.textContent = base + 1;
+        showToast('已为这条好脚话题点赞');
+      }else{
+        span.textContent = base;
+        showToast('已取消点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入你的收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ 手风琴 ---------- */
+  document.querySelectorAll('.acc-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.acc-item');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.acc-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.acc-btn').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- 评论展开 ---------- */
+  var expandBtn = document.getElementById('expandCommentBtn');
+  var extraComments = [
+    {name:'@足疗师阿青', date:'2026-11-29', text:'在社区学到了要关注趾缝，很多异味问题其实来自没擦干，这个提醒非常关键。'},
+    {name:'@慢跑的小满', date:'2026-11-27', text:'新买的鞋垫开始用一周了，足弓位置不再顶脚，看来选对弧度真的很重要。'},
+    {name:'@冬日暖脚', date:'2026-11-26', text:'两层穿法已经推荐给家里老人，保暖又不太挤脚，希望社区多做冬季专题。'}
+  ];
+  var expanded = false;
+  expandBtn.addEventListener('click', function(){
+    var list = document.getElementById('commentList');
+    if(!expanded){
+      extraComments.forEach(function(c){
+        var div = document.createElement('div');
+        div.className = 'comment';
+        var b = document.createElement('b'); b.textContent = c.name;
+        var t = document.createElement('time'); t.textContent = c.date; t.setAttribute('datetime', c.date);
+        var p = document.createElement('p'); p.textContent = c.text;
+        div.appendChild(b); div.appendChild(document.createTextNode(' '));
+        div.appendChild(t); div.appendChild(p);
+        list.appendChild(div);
+      });
+      expandBtn.textContent = '收起更多动态 ▴';
+      expanded = true;
+      showToast('已展开更多社区动态');
+    }else{
+      while(list.children.length > 3){ list.removeChild(list.lastElementChild); }
+      expandBtn.textContent = '展开更多动态 ▾';
+      expanded = false;
+    }
+  });
+
+  /* ---------- 投票 ---------- */
+  var pollRadios = document.querySelectorAll('input[name="pol01"]');
+  var pollResult = document.getElementById('pollResult');
+  var pollData = {'每天':36, '每周':42, '偶尔':15, '以后':7};
+  pollRadios.forEach(function(r){
+    r.addEventListener('change', function(){
+      pollResult.textContent = '你选择了「' + r.value + '」，目前有 ' + pollData[r.value] + '% 的社区成员与你的习惯相近。';
+      showToast('感谢参与本周小调查');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 分享提示 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href})
+        .catch(function(){});
+    }else{
+      showToast('可复制本页链接后分享给好友');
+    }
+  });
+
+  /* ---------- 弹窗控制 ---------- */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('show');
+    m.setAttribute('aria-hidden','false');
+  }
+  function closeModal(id){
+    var m = document.getElementById(id);
+    m.classList.remove('show');
+    m.setAttribute('aria-hidden','true');
+  }
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.dataset.close); });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) closeModal(mask.id);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(function(m){ closeModal(m.id); });
+    }
+  });
+
+  document.getElementById('openPostBtn').addEventListener('click', function(){ openModal('postModal'); });
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal('reportModal'); });
+
+  document.getElementById('submitPost').addEventListener('click', function(){
+    var t = document.getElementById('postTitle').value.trim();
+    var c = document.getElementById('postContent').value.trim();
+    if(!t || !c){
+      showToast('请填写标题与正文后再提交');
+      return;
+    }
+    closeModal('postModal');
+    document.getElementById('postTitle').value = '';
+    document.getElementById('postContent').value = '';
+    showToast('投稿已提交，感谢分享你的好脚经验');
+  });
+
+  document.getElementById('submitReport').addEventListener('click', function(){
+    var r = document.getElementById('reportText').value.trim();
+    if(!r){
+      showToast('请填写反馈说明');
+      return;
+    }
+    closeModal('reportModal');
+    document.getElementById('reportText').value = '';
+    showToast('反馈已收到，编辑团队将尽快核实');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Reveal 动效 ---------- */
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    revealEls.forEach(function(el){ io.observe(el); });
+  }else{
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+  </html>
