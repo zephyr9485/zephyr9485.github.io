@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>静漫天堂二次元_静漫天堂二次元社区_静漫天堂动漫资讯</title>
+<meta name="description" content="静漫天堂二次元是面向动漫爱好者的二次元文化社区，提供新番资讯、番剧解析、角色周边与同好交流，打造安静舒适的追番与创作空间。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#5b4bdb;
+  --brand-2:#8f7bff;
+  --brand-deep:#372a9e;
+  --accent:#ff7aa8;
+  --ink:#1d1a2e;
+  --muted:#6a657f;
+  --bg:#f6f5fb;
+  --card:#ffffff;
+  --line:#e5e2f2;
+  --shadow:0 12px 30px rgba(58,45,140,.12);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;border-radius:0 0 10px 0;z-index:999;}
+.skip:focus{left:0;}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px;}
+
+/* ---------- Header ---------- */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.bar{
+  display:flex;align-items:center;gap:1.2rem;
+  padding:.75rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.22rem;letter-spacing:.02em;
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo .mark{
+  width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(91,75,219,.35);
+}
+nav.main{margin-left:auto;}
+nav.main ul{
+  display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;
+}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:10px;
+  font-size:.93rem;color:var(--muted);font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#efedfb;color:var(--brand-deep);}
+nav.main a.active{background:var(--brand);color:#fff;}
+.menu-btn{
+  display:none;margin-left:auto;
+  background:#efedfb;border:1px solid var(--line);color:var(--brand-deep);
+  font-size:1rem;font-weight:700;padding:.5rem .8rem;border-radius:10px;cursor:pointer;
+}
+.cta{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-weight:700;font-size:.9rem;
+  padding:.55rem 1.05rem;border-radius:999px;
+  box-shadow:0 8px 20px rgba(91,75,219,.28);
+  transition:transform .2s,box-shadow .2s;
+  white-space:nowrap;
+}
+.cta:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(91,75,219,.38);}
+
+@media (max-width:900px){
+  .menu-btn{display:block;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    display:none;padding:.6rem 0 1rem;
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.15rem;width:92vw;margin:0 auto;}
+  nav.main a{padding:.7rem .9rem;border-radius:12px;font-size:1rem;}
+  header.site .cta{display:none;}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(255,122,168,.28),transparent 60%),
+    radial-gradient(700px 420px at 6% 110%,rgba(91,75,219,.20),transparent 62%),
+    linear-gradient(160deg,#f9f8ff 0%,#efeefe 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero .wrap{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;
+  align-items:center;padding:3.6rem 0 3.2rem;
+}
+.tagpill{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);
+  color:var(--brand-deep);font-size:.82rem;font-weight:700;
+  padding:.35rem .85rem;border-radius:999px;margin-bottom:1rem;
+  box-shadow:0 4px 12px rgba(58,45,140,.08);
+}
+.tagpill i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block;}
+.hero h1{
+  font-size:clamp(1.8rem,4.2vw,3rem);
+  letter-spacing:-.01em;margin-bottom:.5rem;
+}
+.hero h1 span{color:var(--brand);}
+.hero .lead{
+  font-size:clamp(1rem,1.6vw,1.12rem);color:var(--muted);
+  max-width:36em;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.ghost{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:#fff;border:1.5px solid var(--line);color:var(--brand-deep);
+  font-weight:700;font-size:.92rem;padding:.62rem 1.1rem;border-radius:999px;
+  transition:border-color .2s,transform .2s;
+  cursor:pointer;font-family:inherit;
+}
+.ghost:hover{border-color:var(--brand-2);transform:translateY(-2px);}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:0 24px 50px rgba(58,45,140,.24);
+  border:6px solid #fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:1.6rem .9rem .8rem;color:#fff;font-size:.82rem;
+  background:linear-gradient(to top,rgba(29,26,46,.78),transparent);
+}
+.hero-stats{
+  display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;
+}
+.hero-stats div strong{display:block;font-size:1.3rem;color:var(--brand-deep);}
+.hero-stats div span{font-size:.8rem;color:var(--muted);}
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;padding:2.4rem 0 2.6rem;}
+  .hero-figure{order:-1;}
+}
+
+/* ---------- Section shell ---------- */
+section{padding:3.4rem 0;}
+.sec-head{max-width:46em;margin-bottom:2rem;}
+.sec-head .eyebrow{
+  font-size:.8rem;font-weight:800;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--brand);margin-bottom:.4rem;
+}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.1rem);}
+.sec-head p{color:var(--muted);margin:0;}
+
+/* ---------- News grid ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(58,45,140,.05);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d3cdf5;}
+.card .thumb{overflow:hidden;background:#efedfb;}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s;}
+.card:hover .thumb img{transform:scale(1.05);}
+.card .body{padding:1.05rem 1.15rem 1.25rem;flex:1;display:flex;flex-direction:column;}
+.chip{
+  display:inline-block;font-size:.72rem;font-weight:800;
+  color:var(--brand-deep);background:#efedfb;
+  padding:.18rem .6rem;border-radius:999px;margin-bottom:.55rem;
+}
+.card h3{font-size:1.06rem;margin-bottom:.35rem;}
+.card p{font-size:.9rem;color:var(--muted);margin-bottom:.9rem;}
+.meta{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  font-size:.78rem;color:var(--muted);margin-top:auto;
+}
+.like{
+  background:none;border:none;cursor:pointer;font-family:inherit;
+  font-size:.8rem;color:var(--muted);display:inline-flex;align-items:center;gap:.3rem;
+  border-radius:8px;padding:.2rem .45rem;transition:background .2s,color .2s;
+}
+.like:hover{background:#fdeef4;color:var(--accent);}
+.like.on{color:var(--accent);font-weight:800;}
+@media (max-width:980px){.grid-3{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:620px){.grid-3,.grid-2{grid-template-columns:1fr;}}
+
+/* ---------- Filter ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.7rem .8rem;margin-bottom:1.6rem;
+}
+.filter-bar .chip-btn{
+  font-family:inherit;font-size:.86rem;font-weight:700;cursor:pointer;
+  border:1px solid var(--line);background:#faf9ff;color:var(--muted);
+  padding:.4rem .9rem;border-radius:999px;transition:all .2s;
+}
+.filter-bar .chip-btn:hover{border-color:var(--brand-2);color:var(--brand-deep);}
+.filter-bar .chip-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(91,75,219,.28);}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:#faf9ff;border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .9rem;
+}
+.search-box input{
+  border:none;background:transparent;font-family:inherit;font-size:.88rem;
+  padding:.38rem 0;color:var(--ink);outline:none;width:11rem;
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;font-family:inherit;
+  font-size:.8rem;font-weight:700;padding:.4rem .8rem;border-radius:999px;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-deep);}
+@media (max-width:720px){.search-box{width:100%;margin-left:0;} .search-box input{width:100%;}}
+.empty-hint{
+  display:none;text-align:center;color:var(--muted);font-size:.92rem;
+  padding:2rem 1rem;border:1px dashed var(--line);border-radius:14px;background:#fff;
+}
+
+/* ---------- Character / topic list ---------- */
+.charlist{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.charcard{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:1rem;text-align:center;transition:transform .22s,box-shadow .22s;
+}
+.charcard:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.charcard img{width:72px;height:72px;border-radius:50%;object-fit:cover;margin:0 auto .7rem;border:3px solid #efedfb;}
+.charcard h3{font-size:.98rem;margin-bottom:.2rem;}
+.charcard p{font-size:.8rem;color:var(--muted);margin:0;}
+@media (max-width:980px){.charlist{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:420px){.charlist{grid-template-columns:1fr;}}
+
+/* ---------- Feature / Analysis ---------- */
+.split{
+  display:grid;grid-template-columns:.95fr 1.05fr;gap:2.4rem;align-items:center;
+}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;}
+.split h2{font-size:clamp(1.4rem,3vw,2rem);}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0;}
+.checklist li{
+  position:relative;padding-left:1.9rem;margin-bottom:.85rem;
+  font-size:.95rem;color:#3c3752;
+}
+.checklist li::before{
+  content:"✦";position:absolute;left:0;top:0;color:var(--accent);font-weight:800;
+}
+@media (max-width:860px){.split{grid-template-columns:1fr;} .split img{order:-1;}}
+
+/* ---------- Quote ---------- */
+.quote{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:22px;padding:2.6rem 2rem;position:relative;overflow:hidden;
+}
+.quote::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;
+  border-radius:50%;background:rgba(255,122,168,.35);filter:blur(10px);
+}
+.quote blockquote{margin:0;font-size:clamp(1.1rem,2.2vw,1.5rem);font-weight:700;line-height:1.6;position:relative;z-index:1;}
+.quote p{color:rgba(255,255,255,.82);margin:.9rem 0 0;font-size:.92rem;position:relative;z-index:1;}
+
+/* ---------- FAQ ---------- */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;font-family:inherit;font-size:.98rem;font-weight:700;
+  background:none;border:none;cursor:pointer;padding:1rem 1.1rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--ink);
+}
+.faq-q:hover{background:#faf9ff;}
+.faq-q .ico{color:var(--brand);font-size:1.1rem;transition:transform .25s;flex:none;}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  font-size:.92rem;color:var(--muted);
+}
+.faq-a .inner{padding:0 1.1rem 1.05rem;}
+
+/* ---------- Join / CTA band ---------- */
+.join{
+  background:#fff;border:1px solid var(--line);border-radius:22px;
+  padding:2.4rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 4px 18px rgba(58,45,140,.06);
+}
+.join h2{margin-bottom:.5rem;}
+.join p{color:var(--muted);margin-bottom:0;}
+.join-form{display:flex;flex-direction:column;gap:.7rem;}
+.join-form input{
+  font-family:inherit;font-size:.95rem;padding:.75rem 1rem;border-radius:12px;
+  border:1.5px solid var(--line);background:#faf9ff;color:var(--ink);outline:none;
+}
+.join-form input:focus{border-color:var(--brand-2);background:#fff;}
+.join-form button{
+  font-family:inherit;font-size:.95rem;font-weight:800;cursor:pointer;
+  padding:.8rem 1rem;border:none;border-radius:12px;color:#fff;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  box-shadow:0 10px 22px rgba(91,75,219,.3);transition:transform .2s;
+}
+.join-form button:hover{transform:translateY(-2px);}
+.form-tip{font-size:.8rem;color:var(--brand-deep);min-height:1.2em;}
+@media (max-width:840px){.join{grid-template-columns:1fr;padding:1.8rem;}}
+
+/* ---------- Footer ---------- */
+footer.site{
+  background:#1b1830;color:#c9c4e4;padding:3rem 0 1.6rem;margin-top:2rem;
+}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+footer.site h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;letter-spacing:.03em;}
+footer.site p{font-size:.86rem;color:#a49fcb;line-height:1.8;}
+footer.site ul{list-style:none;margin:0;padding:0;}
+footer.site li{margin-bottom:.5rem;}
+footer.site a{font-size:.86rem;color:#b7b1dc;transition:color .2s;}
+footer.site a:hover{color:#fff;}
+.foot-logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;color:#fff;font-size:1.1rem;margin-bottom:.8rem;
+}
+.foot-logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;font-size:.8rem;color:#fff;
+}
+.foot-bottom{
+  border-top:1px solid #2e2a4d;margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.78rem;color:#8c86b3;
+}
+@media (max-width:860px){footer.site .cols{grid-template-columns:1fr 1fr;}}
+@media (max-width:520px){footer.site .cols{grid-template-columns:1fr;}}
+
+/* ---------- Back to top & toast ---------- */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:120;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(91,75,219,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1d1a2e;color:#fff;font-size:.88rem;font-weight:600;
+  padding:.7rem 1.2rem;border-radius:999px;z-index:200;
+  opacity:0;pointer-events:none;transition:all .3s;
+  box-shadow:0 14px 30px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+.fav{
+  background:none;border:none;cursor:pointer;font-family:inherit;font-size:.8rem;
+  color:var(--muted);display:inline-flex;align-items:center;gap:.3rem;
+  border-radius:8px;padding:.2rem .45rem;transition:background .2s,color .2s;
+}
+.fav:hover{background:#efedfb;color:var(--brand);}
+.fav.on{color:var(--brand);font-weight:800;}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="静漫天堂二次元 首页">
+      <span class="mark" aria-hidden="true">静</span>静漫天堂二次元
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#news">新番资讯</a></li>
+        <li><a href="#topics">番剧推荐</a></li>
+        <li><a href="#chars">角色图鉴</a></li>
+        <li><a href="#analysis">深度解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <a class="cta" href="#join">成为同好 →</a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <div class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <span class="tagpill"><i></i>安静的角落 · 热烈的热爱</span>
+        <h1>静漫天堂二次元，<span>认真追番也认真生活</span></h1>
+        <p class="lead">静漫天堂二次元是一个为动漫爱好者准备的二次元文化社区。我们整理每个季度的新番资讯，撰写不剧透的番剧解析，记录角色与故事背后的创作细节，也留出一块安静的角落，让喜欢二次元的人慢慢聊、慢慢看。</p>
+        <div class="hero-actions">
+          <a class="cta" href="#news">浏览本期新番 →</a>
+          <button class="ghost" id="copyBtn" type="button">复制本站链接</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1800+</strong><span>收录番剧条目</span></div>
+          <div><strong>260+</strong><span>原创解析长文</span></div>
+          <div><strong>12 季</strong><span>新番观察记录</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=80" alt="静漫天堂二次元动漫风格插画，安静氛围的二次元场景" width="900" height="675" fetchpriority="high">
+        <figcaption>安静的下午，一杯热茶，一部刚开播的新番。</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Season News</div>
+        <h2>本期新番资讯：静漫天堂二次元编辑部的观察笔记</h2>
+        <p>新番开播的第一周，我们更关心的是节奏、作画稳定度和叙事线索，而不是首集的热度数字。以下内容来自编辑部日常看片记录，尽量少剧透、多讲门道。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip-btn on" data-cat="all" type="button">全部</button>
+        <button class="chip-btn" data-cat="新番" type="button">新番</button>
+        <button class="chip-btn" data-cat="解析" type="button">解析</button>
+        <button class="chip-btn" data-cat="周边" type="button">周边</button>
+        <button class="chip-btn" data-cat="活动" type="button">活动</button>
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索资讯</label>
+          <input id="searchInput" type="search" placeholder="搜索番剧或关键词…">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="newsGrid">
+        <article class="card" data-cat="新番">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=700&q=80" alt="静漫天堂二次元新番原创动画的街道场景插画" loading="lazy" width="700" height="438"></div>
+          <div class="body">
+            <span class="chip">新番</span>
+            <h3>原创动画《雾港来信》开播：慢节奏也能抓住观众</h3>
+            <p>三集过后，这部作品的叙事重心逐渐清晰。它把大量篇幅放在日常细节上，用生活流的方式推进人物关系，适合在安静的环境里一集一集看。</p>
+            <div class="meta">
+              <span>2026-12-01</span>
+              <button class="like" type="button" data-count="86">♡ <span>86</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="解析">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=700&q=80" alt="静漫天堂二次元番剧分镜与作画解析用参考画面" loading="lazy" width="700" height="438"></div>
+          <div class="body">
+            <span class="chip">解析</span>
+            <h3>为什么这一季的作画讨论格外热？从三个镜头说起</h3>
+            <p>作画讨论不只是数帧数。我们从运镜、原画风格和时间轴三个角度，拆解本季被反复提及的三组镜头，看看它们究竟好在哪里。</p>
+            <div class="meta">
+              <span>2026-11-29</span>
+              <button class="like" type="button" data-count="134">♡ <span>134</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="周边">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=700&q=80" alt="静漫天堂二次元角色周边手办陈列展示" loading="lazy" width="700" height="438"></div>
+          <div class="body">
+            <span class="chip">周边</span>
+            <h3>冬季周边指南：哪些角色单品值得放进书桌</h3>
+            <p>收藏不是越多越好。我们按摆放场景、尺寸和预算整理了一批适合放在书桌与书架上的角色周边，兼顾观赏性与日常使用。</p>
+            <div class="meta">
+              <span>2026-11-26</span>
+              <button class="like" type="button" data-count="59">♡ <span>59</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="活动">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=80" alt="静漫天堂二次元线下同好交流会现场氛围" loading="lazy" width="700" height="438"></div>
+          <div class="body">
+            <span class="chip">活动</span>
+            <h3>静漫天堂二次元冬日同好会：一场不赶时间的线下交流</h3>
+            <p>不设嘈杂舞台，只安排长桌与茶水。参与者带上自己最喜欢的一部番剧，用十分钟讲清楚喜欢的理由，然后交换书单。</p>
+            <div class="meta">
+              <span>2026-11-22</span>
+              <button class="like" type="button" data-count="102">♡ <span>102</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="新番">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1618336753974-aae8e04506aa?auto=format&fit=crop&w=700&q=80" alt="静漫天堂二次元新番音乐题材作品场景" loading="lazy" width="700" height="438"></div>
+          <div class="body">
+            <span class="chip">新番</span>
+            <h3>音乐题材新番的第一集：声音设计比剧情更抢眼</h3>
+            <p>本作在混音与配乐上做了不少尝试，环境音的层次感尤其明显。如果你习惯戴耳机看番，这一部值得用稍好的设备重看第一集。</p>
+            <div class="meta">
+              <span>2026-11-18</span>
+              <button class="like" type="button" data-count="77">♡ <span>77</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="解析">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1601850494422-3cf14624b0b3?auto=format&fit=crop&w=700&q=80" alt="静漫天堂二次元叙事结构解析用笔记本与脚本" loading="lazy" width="700" height="438"></div>
+          <div class="body">
+            <span class="chip">解析</span>
+            <h3>从三幕到四幕：短篇动画如何在 22 分钟里完成起承转合</h3>
+            <p>22 分钟的篇幅限制决定了叙事节奏。我们以本季几部短篇结构明显的作品为例，聊聊分镜表和剧本如何在有限时长里找到平衡。</p>
+            <div class="meta">
+              <span>2026-11-14</span>
+              <button class="like" type="button" data-count="91">♡ <span>91</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的内容，换个关键词试试，比如“新番”“解析”或角色名。</p>
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section id="topics" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Watch List</div>
+        <h2>静漫天堂二次元番剧推荐：按心情挑一部</h2>
+        <p>每个人的追番节奏都不一样。有人喜欢一口气看完，有人习惯每天睡前看半集。我们把作品按观感氛围做了分类，方便你在合适的时间遇到合适的故事。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="静漫天堂二次元治愈系番剧推荐用宁静风景画面" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>治愈日常向：适合结束一天后慢慢看</h3>
+            <p>这一类作品通常冲突温和、节奏舒缓，画面里有很多生活化的细节。追番时不必赶进度，一集一集地看，反而更容易记住里面的人情味。静漫天堂二次元的编辑们常常把这类作品留到周末下午，配一杯茶，慢慢看到片尾曲结束。</p>
+            <div class="meta"><span>推荐指数 ★★★★★</span><button class="fav" type="button">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517677208171-0bc6725a3e60?auto=format&fit=crop&w=800&q=80" alt="静漫天堂二次元热血成长番剧推荐用城市夜景画面" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>成长冒险向：人物弧光清晰的连载作品</h3>
+            <p>好的成长故事不是让角色变强，而是让他做出选择。这类作品通常在中期迎来转折，前后呼应紧密，适合和朋友一起讨论剧情走向。我们更关注角色动机是否成立，而不是单纯的战斗场面规模。</p>
+            <div class="meta"><span>推荐指数 ★★★★☆</span><button class="fav" type="button">☆ 收藏</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHARS -->
+  <section id="chars">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Character Archive</div>
+        <h2>角色图鉴：静漫天堂二次元读者最常提起的面孔</h2>
+        <p>角色是二次元作品里最容易被记住的部分。我们按人物标签整理了本季读者讨论度较高的角色，记录他们的设定、成长线与代表台词，方便新观众快速熟悉。</p>
+      </div>
+      <div class="charlist">
+        <div class="charcard">
+          <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80" alt="静漫天堂二次元角色图鉴人物头像插画一" loading="lazy" width="200" height="200">
+          <h3>雾岛遥</h3>
+          <p>安静系主角 · 擅长倾听</p>
+        </div>
+        <div class="charcard">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="静漫天堂二次元角色图鉴人物头像插画二" loading="lazy" width="200" height="200">
+          <h3>白川铃</h3>
+          <p>行动派少女 · 直率坦荡</p>
+        </div>
+        <div class="charcard">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" alt="静漫天堂二次元角色图鉴人物头像插画三" loading="lazy" width="200" height="200">
+          <h3>结城透</h3>
+          <p>冷静观察者 · 外冷内热</p>
+        </div>
+        <div class="charcard">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=200&q=80" alt="静漫天堂二次元角色图鉴人物头像插画四" loading="lazy" width="200" height="200">
+          <h3>小野寺灯</h3>
+          <p>温柔记录者 · 故事见证人</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANALYSIS -->
+  <section id="analysis" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap split">
+      <img src="https://images.unsplash.com/photo-1522252234503-e35647580352?auto=format&fit=crop&w=900&q=80" alt="静漫天堂二次元深度解析栏目使用的工作台与笔记画面" loading="lazy" width="900" height="720">
+      <div>
+        <div class="eyebrow" style="font-size:.8rem;font-weight:800;letter-spacing:.14em;color:var(--brand);margin-bottom:.4rem;">Deep Analysis</div>
+        <h2>深度解析：我们如何读懂一部二次元作品</h2>
+        <p>静漫天堂二次元的解析栏目坚持三件事：不剧透关键转折、不为了流量夸大争议、不把个人喜好当作唯一标准。我们相信，好的讨论能让看完的人更懂，也让没看过的人愿意了解。</p>
+        <ul class="checklist">
+          <li>先讲叙事：故事结构、伏笔回收和人物动机是否自洽。</li>
+          <li>再看视听：分镜、色彩、配乐与声音设计如何为情绪服务。</li>
+          <li>最后谈语境：作品所处的类型传统与时代背景，避免断章取义。</li>
+          <li>保留分歧：同一部作品可以有不同的解读，我们更愿意呈现理由。</li>
+        </ul>
+        <p style="margin-top:1.2rem;color:var(--muted);font-size:.92rem;">过去十二季里，我们整理了超过两百六十篇长文，覆盖新番首集观察、中期回看和完结复盘。所有文章都以“看完能说清楚一点东西”为目标，而不是为了凑字数。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section>
+    <div class="wrap">
+      <div class="quote">
+        <blockquote>“喜欢的理由可以很简单，但值得被认真讲出来。”</blockquote>
+        <p>——静漫天堂二次元编辑部，写给每一位愿意慢慢看番的同好</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">FAQ</div>
+        <h2>关于静漫天堂二次元的常见问题</h2>
+        <p>第一次来的朋友常问的几个问题，我们整理在这里。如果还有疑问，欢迎在加入我们板块留下联系方式。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">静漫天堂二次元主要提供哪些内容？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div class="inner">我们提供每季新番资讯、番剧推荐、角色图鉴、深度解析与同好活动信息。内容以文字为主，辅以少量配图，方便在手机和电脑上阅读。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">解析文章会剧透吗？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div class="inner">首集观察和中期回看原则上不涉及关键转折的剧透，完结复盘会在标题中标注。阅读前可以先看标题与导语判断是否适合自己。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何参与线下同好交流？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div class="inner">每季度我们会组织一次小型交流活动，名额有限，通过加入我们板块留下邮箱即可收到报名通知。活动以分享和讨论为主，不设商业环节。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">可以投稿自己的番剧解析吗？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div class="inner">欢迎投稿。我们更看重观点与论据是否清晰，篇幅不限。投稿前建议先阅读几篇现有解析，了解我们的写作习惯与栏目风格。</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join">
+    <div class="wrap">
+      <div class="join">
+        <div>
+          <h2>加入静漫天堂二次元同好会</h2>
+          <p>留下邮箱，第一时间收到新番观察、解析更新与线下活动通知。我们不会频繁打扰，每季最多两封，随时可以退订。也欢迎你在这里写下最喜欢的一部番剧。</p>
+        </div>
+        <form class="join-form" id="joinForm" novalidate>
+          <label for="joinEmail" class="skip">邮箱地址</label>
+          <input id="joinEmail" type="email" placeholder="你的邮箱地址" autocomplete="email">
+          <button type="submit">订阅同好会通讯</button>
+          <div class="form-tip" id="formTip" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="foot-logo"><span class="mark" aria-hidden="true">静</span>静漫天堂二次元</div>
+        <p>安静地看番，认真地讨论。静漫天堂二次元希望为动漫爱好者保留一个不喧哗的交流空间，让每一次喜欢都有地方安放。</p>
+      </div>
+      <div>
+        <h4>栏目</h4>
+        <ul>
+          <li><a href="#news">新番资讯</a></li>
+          <li><a href="#topics">番剧推荐</a></li>
+          <li><a href="#chars">角色图鉴</a></li>
+          <li><a href="#analysis">深度解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">加入我们</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>同好关键词</h4>
+        <ul>
+          <li>新番观察</li>
+          <li>番剧解析</li>
+          <li>角色图鉴</li>
+          <li>二次元社区</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 静漫天堂二次元 · 内容为原创观察与整理，仅供同好交流。</span>
+      <span>本站为动漫文化交流站点，所有配图仅作氛围示意。</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Mobile nav ---------- */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '菜单 ☰';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Copy link ---------- */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，欢迎分享给同好');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制，欢迎分享给同好'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- Likes ---------- */
+  document.querySelectorAll('.like').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    var on = false;
+    btn.addEventListener('click', function(){
+      on = !on;
+      var num = on ? base + 1 : base;
+      btn.classList.toggle('on', on);
+      btn.innerHTML = (on ? '♥ ' : '♡ ') + '<span>' + num + '</span>';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if(on){ showToast('已点赞，感谢你的喜欢'); }
+    });
+  });
+
+  /* ---------- Favorites ---------- */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* ---------- Filter + search ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#newsGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip-btn'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var catOk = currentCat === 'all' || cat === currentCat;
+      var qOk = q === '' || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    emptyHint.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      chips.forEach(function(b){ b.classList.remove('on'); });
+      btn.classList.add('on');
+      currentCat = btn.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* ---------- FAQ ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- Join form ---------- */
+  var form = document.getElementById('joinForm');
+  var email = document.getElementById('joinEmail');
+  var tip = document.getElementById('formTip');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = email.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      tip.textContent = '请填写有效的邮箱地址，方便我们发送同好会通知。';
+      tip.style.color = '#c0396b';
+      email.focus();
+      return;
+    }
+    tip.textContent = '订阅成功，下一封通讯会在新番开播前送达。';
+    tip.style.color = 'var(--brand-deep)';
+    email.value = '';
+    showToast('订阅成功，欢迎加入同好会');
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "静漫天堂二次元",
+  "alternateName": "静漫天堂二次元动漫文化社区",
+  "url": "https://example.com/",
+  "description": "静漫天堂二次元是面向动漫爱好者的二次元文化社区，提供新番资讯、番剧解析、角色周边与同好交流，打造安静舒适的追番与创作空间。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "静漫天堂二次元",
+    "description": "专注于新番观察、番剧解析与角色图鉴的二次元内容社区"
+  }
+}
+</script>
+</body>
+</html>
